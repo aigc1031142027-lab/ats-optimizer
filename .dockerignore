@@ -1,0 +1,12 @@
+﻿pylib/
+outputs/
+work/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+README.md
+start.ps1
+test_*.py
+debug_*.py
+*.log
